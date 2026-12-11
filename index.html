@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>PUC CSE-47(F) Friends Football Arena</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app-shell">
+    <main id="content-area">
+      <div id="menu"></div>
+      <div id="play" hidden>
+        <header>
+          <button id="back">Menu</button>
+          <b id="hud"></b>
+          <button id="again">Restart</button>
+          <button id="snd">Sound on</button>
+        </header>
+        <canvas id="c" width="1000" height="600"></canvas>
+        <div id="pad">
+          <div id="stick"><i></i></div>
+          <div><button id="bB"></button><button id="bA"></button></div>
+        </div>
+        <p id="help"></p>
+      </div>
+    </main>
+    <footer id="site-footer">
+      <p class="credit-line">Development by Maruful Islam Hridoy, Department of Computer Science and Engineering(CSE), Premier University</p>
+    </footer>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/football.js"></script>
+  <script src="js/kabaddi.js"></script>
+</body>
+</html>
